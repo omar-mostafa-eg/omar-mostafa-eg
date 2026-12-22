@@ -71,7 +71,7 @@ Three builds are open on my desk. The [vibe coding field guide](https://omar-mos
 ## Contact
 
 <p align="center">
-  <a href="https://wa.me/201006960046"><b>WhatsApp</b></a> +20 100 696 0046 &nbsp;·&nbsp; <a href="https://t.me/omar_aix"><b>Telegram</b></a> @omar_aix &nbsp;·&nbsp; <a href="https://www.instagram.com/0mar.m0stafa/"><b>Instagram</b></a> @0mar.m0stafa<br>
+  <a href="https://t.me/omar_aix"><b>Telegram</b></a> @omar_aix &nbsp;·&nbsp; <a href="https://www.instagram.com/0mar.m0stafa/"><b>Instagram</b></a> @0mar.m0stafa<br>
   <a href="https://www.linkedin.com/in/omar-mostafa-78886742b"><b>LinkedIn</b></a> in/omar-mostafa-78886742b &nbsp;·&nbsp; <a href="https://mostaql.com/u/Omar_help1"><b>Mostaql</b></a> Omar_help1
 </p>
 
