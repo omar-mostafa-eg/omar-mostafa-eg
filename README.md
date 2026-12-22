@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-v2.svg">
-    <img src="assets/hero-light-v2.svg" width="100%" alt="Omar Mostafa, AI artist and visual identity designer in Cairo, Egypt">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-v3.svg">
+    <img src="assets/hero-light-v3.svg" width="100%" alt="Omar Mostafa, AI artist and visual identity designer in Cairo, Egypt">
   </picture>
 </p>
 
@@ -13,40 +13,37 @@ Three builds are open on my desk. The [vibe coding field guide](https://omar-mos
 
 ## Selected work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://omar-mostafa-eg.github.io/vibe-coding-field-guide/"><img src="assets/work-vibe.jpg" width="400" alt="The vibe coding field guide home page: Software you describe, not type."></a>
-      <br><b>vibe-coding-field-guide</b><br>
-      <sub>A page on building software by describing it: the five-beat loop, the toolkit, where it breaks, and four builds you can play, each with one fault planted in it.</sub><br>
-      <sub><code>HTML</code> <code>CSS</code> <code>JavaScript</code></sub><br>
-      <sub><a href="https://omar-mostafa-eg.github.io/vibe-coding-field-guide/">Open live &rarr;</a> &nbsp;·&nbsp; <a href="https://github.com/omar-mostafa-eg/vibe-coding-field-guide">Code</a></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://omar-mostafa-eg.github.io/Omar_aix/"><img src="assets/work-portfolio.jpg" width="400" alt="The portfolio home page: I Create What AI Dreams About, with a portrait."></a>
-      <br><b>Omar_aix</b><br>
-      <sub>My portfolio: AI art and visual identity work in one page, with a language switch for English, Arabic and Chinese.</sub><br>
-      <sub><code>HTML</code> <code>CSS</code> <code>JavaScript</code></sub><br>
-      <sub><a href="https://omar-mostafa-eg.github.io/Omar_aix/">Open live &rarr;</a> &nbsp;·&nbsp; <a href="https://github.com/omar-mostafa-eg/Omar_aix">Code</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/omar-mostafa-eg/evacurate"><img src="assets/work-evacurate.jpg" width="400" alt="The Evacurate poster: 0.4 s alarm response, 6 of 6 tests passed, 2 exits opened automatically."></a>
-      <br><b>evacurate</b><br>
-      <sub>An alarm that gets people out. An Arduino Uno watches two rooms for fire and gas, then opens both exit doors. 0.4 s from alarm to exit, 6 of 6 test scenarios passing. With Omar Mohamed.</sub><br>
-      <sub><code>C++</code> <code>Arduino</code></sub><br>
-      <sub><a href="https://github.com/omar-mostafa-eg/evacurate">Code</a> &nbsp;·&nbsp; <a href="https://www.tinkercad.com/things/24eXI0Nyjd1-smart-emergency-exit-simulation?sharecode=QobTnE11ZpvVHIsty8xoRQfNblRxFRsoLzp6GKO8SU0">Simulation</a></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Omar-Mohamad/Nexus-CRM-Project"><img src="assets/work-nexus.jpg" width="400" alt="The Nexus CRM logo tile."></a>
-      <br><b>Nexus CRM</b><br>
-      <sub>A local-first, encrypted CRM for Windows: C++17 host, WebView2 front end, AES-256-GCM field encryption, five access tiers and an append-only audit log. With Omar Mohamed.</sub><br>
-      <sub><code>C++17</code> <code>Win32</code> <code>SQLite</code></sub><br>
-      <sub><a href="https://github.com/Omar-Mohamad/Nexus-CRM-Project">Code</a></sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://omar-mostafa-eg.github.io/vibe-coding-field-guide/"><img src="assets/work-vibe.jpg" width="640" alt="The vibe coding field guide home page: Software you describe, not type."></a>
+</p>
+
+**vibe-coding-field-guide**  
+<sub>A page on building software by describing it: the five-beat loop, the toolkit, where it breaks, and four builds you can play, each with one fault planted in it.</sub>  
+<sub><code>HTML</code> <code>CSS</code> <code>JavaScript</code> &nbsp;·&nbsp; <a href="https://omar-mostafa-eg.github.io/vibe-coding-field-guide/">Open live &rarr;</a> &nbsp;·&nbsp; <a href="https://github.com/omar-mostafa-eg/vibe-coding-field-guide">Code</a></sub>
+
+<p align="center">
+  <a href="https://omar-mostafa-eg.github.io/Omar_aix/"><img src="assets/work-portfolio.jpg" width="640" alt="The portfolio home page: I Create What AI Dreams About, with a portrait."></a>
+</p>
+
+**Omar_aix**  
+<sub>My portfolio: AI art and visual identity work in one page, with a language switch for English, Arabic and Chinese.</sub>  
+<sub><code>HTML</code> <code>CSS</code> <code>JavaScript</code> &nbsp;·&nbsp; <a href="https://omar-mostafa-eg.github.io/Omar_aix/">Open live &rarr;</a> &nbsp;·&nbsp; <a href="https://github.com/omar-mostafa-eg/Omar_aix">Code</a></sub>
+
+<p align="center">
+  <a href="https://github.com/omar-mostafa-eg/evacurate"><img src="assets/work-evacurate.jpg" width="640" alt="The Evacurate poster: 0.4 s alarm response, 6 of 6 tests passed, 2 exits opened automatically."></a>
+</p>
+
+**evacurate**  
+<sub>An alarm that gets people out. An Arduino Uno watches two rooms for fire and gas, then opens both exit doors. 0.4 s from alarm to exit, 6 of 6 test scenarios passing. With Omar Mohamed.</sub>  
+<sub><code>C++</code> <code>Arduino</code> &nbsp;·&nbsp; <a href="https://github.com/omar-mostafa-eg/evacurate">Code</a> &nbsp;·&nbsp; <a href="https://www.tinkercad.com/things/24eXI0Nyjd1-smart-emergency-exit-simulation?sharecode=QobTnE11ZpvVHIsty8xoRQfNblRxFRsoLzp6GKO8SU0">Simulation</a></sub>
+
+<p align="center">
+  <a href="https://github.com/Omar-Mohamad/Nexus-CRM-Project"><img src="assets/work-nexus.jpg" width="640" alt="The Nexus CRM card: a local-first, encrypted CRM for Windows, with its host, data, access and network stack."></a>
+</p>
+
+**Nexus CRM**  
+<sub>A local-first, encrypted CRM for Windows: C++17 host, WebView2 front end, AES-256-GCM field encryption, five access tiers and an append-only audit log. With Omar Mohamed.</sub>  
+<sub><code>C++17</code> <code>Win32</code> <code>SQLite</code> &nbsp;·&nbsp; <a href="https://github.com/Omar-Mohamad/Nexus-CRM-Project">Code</a></sub>
 
 <sub>Also built: <a href="https://omar-mostafa-eg.github.io/Mr-ebrahem-shokry--platform/">Mr-ebrahem-shokry--platform</a>, an Arabic course site for biology and integrated-science classes. Three static pages, no build step.</sub>
 
