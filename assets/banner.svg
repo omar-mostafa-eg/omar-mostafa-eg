@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Omar Mostafa - AI artist and visual identity creator, Cairo, Egypt">
+  <defs>
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="420">
+      <stop offset="0" stop-color="#0A0A0C"/>
+      <stop offset="0.62" stop-color="#0B0A0C"/>
+      <stop offset="1" stop-color="#150F0C"/>
+    </linearGradient>
+    <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="946" cy="210" r="430">
+      <stop offset="0" stop-color="#FF4A17" stop-opacity="0.26"/>
+      <stop offset="0.55" stop-color="#FF4A17" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#FF4A17" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.4" cy="1.4" r="1.4" fill="#FFFFFF" fill-opacity="0.055"/>
+    </pattern>
+    <linearGradient id="edge" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">
+      <stop offset="0" stop-color="#FF4A17" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FF4A17" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#FF4A17" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hair" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="420">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#dots)"/>
+  <rect width="1200" height="420" fill="url(#glow)"/>
+
+  <g>
+    <line x1="946" y1="210" x2="946.0" y2="58.0" stroke="#FF4A17" stroke-opacity="0.16" stroke-width="1"/>
+    <line x1="946" y1="210" x2="1077.6" y2="134.0" stroke="#FF4A17" stroke-opacity="0.16" stroke-width="1"/>
+    <line x1="946" y1="210" x2="1077.6" y2="286.0" stroke="#FF4A17" stroke-opacity="0.16" stroke-width="1"/>
+    <line x1="946" y1="210" x2="946.0" y2="362.0" stroke="#FF4A17" stroke-opacity="0.16" stroke-width="1"/>
+    <line x1="946" y1="210" x2="814.4" y2="286.0" stroke="#FF4A17" stroke-opacity="0.16" stroke-width="1"/>
+    <line x1="946" y1="210" x2="814.4" y2="134.0" stroke="#FF4A17" stroke-opacity="0.16" stroke-width="1"/>
+    <polygon points="946.0,58.0 1077.6,134.0 1077.6,286.0 946.0,362.0 814.4,286.0 814.4,134.0" fill="none" stroke="#FF4A17" stroke-opacity="0.92" stroke-width="1.4"/>
+    <polygon points="962.2,78.0 1068.4,158.0 1052.2,290.0 929.8,342.0 823.6,262.0 839.8,130.0" fill="none" stroke="#FF4A17" stroke-opacity="0.81" stroke-width="1.1"/>
+    <polygon points="973.6,99.4 1055.6,178.6 1028.0,289.2 918.4,320.6 836.4,241.4 864.0,130.8" fill="none" stroke="#FF4A17" stroke-opacity="0.69" stroke-width="1.1"/>
+    <polygon points="980.0,121.3 1039.8,195.1 1005.8,283.8 912.0,298.7 852.2,224.9 886.2,136.2" fill="none" stroke="#FF4A17" stroke-opacity="0.57" stroke-width="1.1"/>
+    <polygon points="981.7,142.9 1022.0,207.3 986.3,274.5 910.3,277.1 870.0,212.7 905.7,145.5" fill="none" stroke="#FF4A17" stroke-opacity="0.46" stroke-width="1.1"/>
+    <polygon points="978.7,163.3 1002.8,215.0 970.1,261.7 913.3,256.7 889.2,205.0 921.9,158.3" fill="none" stroke="#FF4A17" stroke-opacity="0.34" stroke-width="1.1"/>
+    <polygon points="971.4,181.8 983.2,217.9 957.7,246.1 920.6,238.2 908.8,202.1 934.3,173.9" fill="none" stroke="#FF4A17" stroke-opacity="0.23" stroke-width="1.1"/>
+    <circle cx="946" cy="210" r="5.5" fill="#FF4A17"/>
+    <circle cx="946" cy="210" r="13" fill="none" stroke="#FF4A17" stroke-opacity="0.45" stroke-width="1"/>
+  </g>
+
+  <line x1="772" y1="86" x2="772" y2="334" stroke="url(#hair)" stroke-width="1"/>
+
+  <text x="72" y="150" fill="#FF4A17" font-size="12.5" letter-spacing="4.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">AI ARTIST · GRAPHIC DESIGNER · CAIRO, EGYPT</text>
+
+  <text x="70" y="238" fill="#FFFFFF" font-size="76" font-weight="700" letter-spacing="-1.8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Omar Mostafa</text>
+  <text x="72" y="282" fill="#C7C7D0" font-size="21" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">I create what AI dreams about.</text>
+
+  <rect x="72" y="306" width="68" height="3" rx="1.5" fill="#FF4A17"/>
+
+  <text x="72" y="362" fill="#6E6E78" font-size="12" letter-spacing="0.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">github.com/omar-mostafa-eg</text>
+
+  <rect x="0" y="419" width="1200" height="1" fill="url(#edge)"/>
+</svg>
