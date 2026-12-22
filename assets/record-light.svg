@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Shipping record: 3 live sites, 5 public repositories, 4 languages">
+<title>Shipping record</title>
+<style>
+ .mono{font-family:'SFMono-Regular',ui-monospace,Menlo,Consolas,'Liberation Mono',monospace}
+ .eyebrow{font-family:'SFMono-Regular',ui-monospace,Menlo,Consolas,'Liberation Mono',monospace;font-size:13px;letter-spacing:3.2px;fill:#0B7A6F}
+ .num{font-family:Georgia,'Iowan Old Style','Palatino Linotype','Times New Roman',serif;font-size:58px;fill:#0C0E12}
+ .cap{font-family:'SFMono-Regular',ui-monospace,Menlo,Consolas,'Liberation Mono',monospace;font-size:11px;letter-spacing:2.2px;fill:#8C939C}
+</style>
+<rect width="1200" height="250" rx="10" fill="#FBFAF6" stroke="#E2DED4"/>
+<text x="64" y="62" class="eyebrow">SHIPPING RECORD</text>
+<line x1="64" y1="84" x2="1136" y2="84" stroke="#E2DED4" stroke-width="1"/>
+
+<text x="64" y="156" class="num">03</text>
+<text x="64" y="186" class="cap">LIVE SITES</text>
+<text x="240" y="156" class="num">05</text>
+<text x="240" y="186" class="cap">PUBLIC REPOS</text>
+<text x="440" y="156" class="num">04</text>
+<text x="440" y="186" class="cap">LANGUAGES</text>
+
+<line x1="600" y1="112" x2="600" y2="200" stroke="#E2DED4" stroke-width="1"/>
+<text x="640" y="118" class="mono" font-size="11" letter-spacing="2.2" fill="#8C939C">BY BYTES, ACROSS PUBLIC REPOSITORIES</text>
+<rect x="640.0" y="138" width="269.8" height="14" rx="2" fill="#0B7A6F"/><rect x="912.8" y="138" width="105.7" height="14" rx="2" fill="#3C9A90"/><rect x="1021.5" y="138" width="78.0" height="14" rx="2" fill="#7CC0B7"/><rect x="1102.5" y="138" width="30.5" height="14" rx="2" fill="#D5CFC2"/>
+<text x="640" y="178" class="mono" font-size="12" letter-spacing="1.6" fill="#5B626B">HTML <tspan fill="#8C939C">55%</tspan></text><text x="764" y="178" class="mono" font-size="12" letter-spacing="1.6" fill="#5B626B">CSS <tspan fill="#8C939C">22%</tspan></text><text x="888" y="178" class="mono" font-size="12" letter-spacing="1.6" fill="#5B626B">JS <tspan fill="#8C939C">16%</tspan></text><text x="1012" y="178" class="mono" font-size="12" letter-spacing="1.6" fill="#5B626B">C++ <tspan fill="#8C939C">7%</tspan></text>
+</svg>
