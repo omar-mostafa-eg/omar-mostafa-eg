@@ -30,7 +30,7 @@ Three builds are open on my desk. The [vibe coding field guide](https://omar-mos
 <sub><code>HTML</code> <code>CSS</code> <code>JavaScript</code> &nbsp;·&nbsp; <a href="https://omar-mostafa-eg.github.io/Omar_aix/">Open live &rarr;</a> &nbsp;·&nbsp; <a href="https://github.com/omar-mostafa-eg/Omar_aix">Code</a></sub>
 
 <p align="center">
-  <a href="https://github.com/omar-mostafa-eg/evacurate"><img src="assets/work-evacurate-3d.jpg" width="640" alt="A 3D model of the Evacurate maquette: two foam-board rooms with red automatic exit doors, servos and an Arduino in the corridor between them."></a>
+  <a href="https://github.com/omar-mostafa-eg/evacurate"><img src="assets/work-evacurate-3d.jpg" width="640" alt="A 3D model of the Evacurate maquette: two foam-board rooms, each with its own gas and flame sensors and red and green status LEDs, and red exit doors swinging open at the far left and far right."></a>
 </p>
 
 **evacurate**  
