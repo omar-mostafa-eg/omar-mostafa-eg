@@ -19,15 +19,15 @@ Three builds are open on my desk. The [vibe coding field guide](https://omar-mos
 
 **vibe-coding-field-guide**  
 <sub>A page on building software by describing it: the five-beat loop, the toolkit, where it breaks, and four builds you can play, each with one fault planted in it.</sub>  
-<sub><code>HTML</code> <code>CSS</code> <code>JavaScript</code> &nbsp;Â·&nbsp; <a href="https://omar-mostafa-eg.github.io/vibe-coding-field-guide/">Open live &rarr;</a> &nbsp;Â·&nbsp; <a href="https://github.com/omar-mostafa-eg/vibe-coding-field-guide">Code</a></sub>
+<sub><code>HTML</code> <code>CSS</code> <code>JavaScript</code> &nbsp;ÃÂ·&nbsp; <a href="https://omar-mostafa-eg.github.io/vibe-coding-field-guide/">Open live &rarr;</a> &nbsp;ÃÂ·&nbsp; <a href="https://github.com/omar-mostafa-eg/vibe-coding-field-guide">Code</a></sub>
 
 <p align="center">
   <a href="https://omar-mostafa-eg.github.io/Omar_aix/"><img src="assets/work-portfolio.jpg" width="640" alt="The portfolio home page: I Create What AI Dreams About, with a portrait."></a>
 </p>
 
 **Omar_aix**  
-<sub>My portfolio: AI art and visual identity work in one page, with a language switch for English, Arabic and Chinese.</sub>  
-<sub><code>HTML</code> <code>CSS</code> <code>JavaScript</code> &nbsp;Â·&nbsp; <a href="https://omar-mostafa-eg.github.io/Omar_aix/">Open live &rarr;</a> &nbsp;Â·&nbsp; <a href="https://github.com/omar-mostafa-eg/Omar_aix">Code</a></sub>
+<sub>My portfolio: AI art and visual identity work in one page, with a language switch for English and Chinese.</sub>  
+<sub><code>HTML</code> <code>CSS</code> <code>JavaScript</code> &nbsp;ÃÂ·&nbsp; <a href="https://omar-mostafa-eg.github.io/Omar_aix/">Open live &rarr;</a> &nbsp;ÃÂ·&nbsp; <a href="https://github.com/omar-mostafa-eg/Omar_aix">Code</a></sub>
 
 <p align="center">
   <a href="https://github.com/omar-mostafa-eg/evacurate"><img src="assets/work-evacurate-v4.jpg" width="640" alt="A 3D model of the Evacurate maquette: two foam-board rooms, each with its own gas and flame sensors and red and green status LEDs, and red exit doors swinging open at the far left and far right."></a>
@@ -35,7 +35,7 @@ Three builds are open on my desk. The [vibe coding field guide](https://omar-mos
 
 **evacurate**  
 <sub>An alarm that gets people out. An Arduino Uno watches two rooms for fire and gas, then opens both exit doors. 0.4 s from alarm to exit, 6 of 6 test scenarios passing. With Omar Mohamed.</sub>  
-<sub><code>C++</code> <code>Arduino</code> &nbsp;Â·&nbsp; <a href="https://github.com/omar-mostafa-eg/evacurate">Code</a> &nbsp;Â·&nbsp; <a href="https://www.tinkercad.com/things/24eXI0Nyjd1-smart-emergency-exit-simulation?sharecode=QobTnE11ZpvVHIsty8xoRQfNblRxFRsoLzp6GKO8SU0">Simulation</a></sub>
+<sub><code>C++</code> <code>Arduino</code> &nbsp;ÃÂ·&nbsp; <a href="https://github.com/omar-mostafa-eg/evacurate">Code</a> &nbsp;ÃÂ·&nbsp; <a href="https://www.tinkercad.com/things/24eXI0Nyjd1-smart-emergency-exit-simulation?sharecode=QobTnE11ZpvVHIsty8xoRQfNblRxFRsoLzp6GKO8SU0">Simulation</a></sub>
 
 <p align="center">
   <a href="https://github.com/Omar-Mohamad/Nexus-CRM-Project"><img src="assets/work-nexus-onboarding.png" width="640" alt="The Nexus setup wizard, step 3 of 3: pick a business workflow, with Orders & Fulfillments selected and a Launch Nexus button."></a>
@@ -43,7 +43,7 @@ Three builds are open on my desk. The [vibe coding field guide](https://omar-mos
 
 **Nexus CRM**  
 <sub>A local-first, encrypted CRM for Windows: C++17 host, WebView2 front end, AES-256-GCM field encryption, five access tiers and an append-only audit log. With Omar Mohamed.</sub>  
-<sub><code>C++17</code> <code>Win32</code> <code>SQLite</code> &nbsp;Â·&nbsp; <a href="https://github.com/Omar-Mohamad/Nexus-CRM-Project">Code</a></sub>
+<sub><code>C++17</code> <code>Win32</code> <code>SQLite</code> &nbsp;ÃÂ·&nbsp; <a href="https://github.com/Omar-Mohamad/Nexus-CRM-Project">Code</a></sub>
 
 <sub>Also built: <a href="https://omar-mostafa-eg.github.io/Mr-ebrahem-shokry--platform/">Mr-ebrahem-shokry--platform</a>, an Arabic course site for biology and integrated-science classes. Three static pages, no build step.</sub>
 
@@ -57,9 +57,9 @@ Three builds are open on my desk. The [vibe coding field guide](https://omar-mos
 
 ## Stack
 
-<b>Design</b> &nbsp; Midjourney Â· FLUX Â· Stable Diffusion Â· Higgsfield Â· Nano Banana Pro
+<b>Design</b> &nbsp; Midjourney ÃÂ· FLUX ÃÂ· Stable Diffusion ÃÂ· Higgsfield ÃÂ· Nano Banana Pro
 
-<b>Code</b> &nbsp; HTML Â· CSS Â· JavaScript Â· C++ Â· Python Â· Arduino Â· Git
+<b>Code</b> &nbsp; HTML ÃÂ· CSS ÃÂ· JavaScript ÃÂ· C++ ÃÂ· Python ÃÂ· Arduino ÃÂ· Git
 
 <p align="center">
   <picture>
@@ -71,10 +71,10 @@ Three builds are open on my desk. The [vibe coding field guide](https://omar-mos
 ## Contact
 
 <p align="center">
-  <a href="https://t.me/omar_aix"><b>Telegram</b></a> @omar_aix &nbsp;Â·&nbsp; <a href="https://www.instagram.com/0mar.m0stafa/"><b>Instagram</b></a> @0mar.m0stafa<br>
-  <a href="https://www.linkedin.com/in/omar-mostafa-78886742b"><b>LinkedIn</b></a> in/omar-mostafa-78886742b &nbsp;Â·&nbsp; <a href="https://mostaql.com/u/Omar_help1"><b>Mostaql</b></a> Omar_help1
+  <a href="https://t.me/omar_aix"><b>Telegram</b></a> @omar_aix &nbsp;ÃÂ·&nbsp; <a href="https://www.instagram.com/0mar.m0stafa/"><b>Instagram</b></a> @0mar.m0stafa<br>
+  <a href="https://www.linkedin.com/in/omar-mostafa-78886742b"><b>LinkedIn</b></a> in/omar-mostafa-78886742b &nbsp;ÃÂ·&nbsp; <a href="https://mostaql.com/u/Omar_help1"><b>Mostaql</b></a> Omar_help1
 </p>
 
 <p align="center">
-  <sub>Cairo, Egypt Â· open to freelance projects, scholarships and creative collaborations worldwide Â· <a href="https://omar-mostafa-eg.github.io/Omar_aix/">omar-mostafa-eg.github.io/Omar_aix</a></sub>
+  <sub>Cairo, Egypt ÃÂ· open to freelance projects, scholarships and creative collaborations worldwide ÃÂ· <a href="https://omar-mostafa-eg.github.io/Omar_aix/">omar-mostafa-eg.github.io/Omar_aix</a></sub>
 </p>
