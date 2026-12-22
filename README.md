@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img src="assets/hero-light.svg" width="100%" alt="Omar Mostafa, AI artist and visual identity designer in Cairo, Egypt">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-v2.svg">
+    <img src="assets/hero-light-v2.svg" width="100%" alt="Omar Mostafa, AI artist and visual identity designer in Cairo, Egypt">
   </picture>
 </p>
 
