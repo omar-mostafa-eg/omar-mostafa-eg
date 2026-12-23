@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Shipping record: 3 live sites, 5 public repositories, 4 languages">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Shipping record: 3 live sites, 6 public repositories, 4 languages">
 <title>Shipping record</title>
 <style>
  .mono{font-family:'SFMono-Regular',ui-monospace,Menlo,Consolas,'Liberation Mono',monospace}
@@ -12,7 +12,7 @@
 
 <text x="64" y="156" class="num">03</text>
 <text x="64" y="186" class="cap">LIVE SITES</text>
-<text x="240" y="156" class="num">05</text>
+<text x="240" y="156" class="num">06</text>
 <text x="240" y="186" class="cap">PUBLIC REPOS</text>
 <text x="440" y="156" class="num">04</text>
 <text x="440" y="186" class="cap">LANGUAGES</text>
