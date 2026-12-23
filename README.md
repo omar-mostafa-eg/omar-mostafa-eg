@@ -64,7 +64,7 @@ Three builds are open on my desk. The [vibe coding field guide](https://omar-mos
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/record-dark.svg">
-    <img src="assets/record-light.svg" width="100%" alt="Shipping record: 3 live sites, 6 public repositories, 4 languages. By bytes across public repositories: HTML 55%, CSS 22%, JavaScript 16%, C++ 7%.">
+    <img src="assets/record-light.svg" width="100%" alt="Shipping record: 3 live sites, 6 public repositories, 4 languages. By bytes across public repositories: HTML 9%, CSS 4%, JavaScript 86%, C++ 1%.">
   </picture>
 </p>
 
