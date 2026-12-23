@@ -38,12 +38,12 @@ Three builds are open on my desk. The [vibe coding field guide](https://omar-mos
 <sub><code>C++</code> <code>Arduino</code> &nbsp;ÃÂ·&nbsp; <a href="https://github.com/omar-mostafa-eg/evacurate">Code</a> &nbsp;ÃÂ·&nbsp; <a href="https://www.tinkercad.com/things/24eXI0Nyjd1-smart-emergency-exit-simulation?sharecode=QobTnE11ZpvVHIsty8xoRQfNblRxFRsoLzp6GKO8SU0">Simulation</a></sub>
 
 <p align="center">
-  <a href="https://github.com/Omar-Mohamad/Nexus-CRM-Project"><img src="assets/work-nexus-onboarding.png" width="640" alt="The Nexus setup wizard, step 3 of 3: pick a business workflow, with Orders & Fulfillments selected and a Launch Nexus button."></a>
+  <a href="https://github.com/omar-mostafa-eg/nexus-crm"><img src="assets/work-nexus-browser.png" width="640" alt="The Nexus card: the name in serif over a pale grid, the line A local-first, encrypted CRM in the browser, and an orbit mark on the right."></a>
 </p>
 
 **Nexus CRM**  
-<sub>A local-first, encrypted CRM for Windows: C++17 host, WebView2 front end, AES-256-GCM field encryption, five access tiers and an append-only audit log. With Omar Mohamed.</sub>  
-<sub><code>C++17</code> <code>Win32</code> <code>SQLite</code> &nbsp;ÃÂ·&nbsp; <a href="https://github.com/Omar-Mohamad/Nexus-CRM-Project">Code</a></sub>
+<sub>A local-first, encrypted CRM that runs in the browser: one static page, five access tiers, an append-only audit log, and AES-256-GCM field encryption before anything reaches storage. My own build of the idea behind Omar Mohamed's Windows app.</sub>  
+<sub><code>HTML</code> <code>CSS</code> <code>JavaScript</code> &nbsp;ÃÂ·&nbsp; <a href="https://github.com/omar-mostafa-eg/nexus-crm">Code</a> &nbsp;ÃÂ·&nbsp; <a href="https://github.com/Omar-Mohamad/Nexus-CRM-Project">Windows original</a></sub>
 
 <sub>Also built: <a href="https://omar-mostafa-eg.github.io/Mr-ebrahem-shokry--platform/">Mr-ebrahem-shokry--platform</a>, an Arabic course site for biology and integrated-science classes. Three static pages, no build step.</sub>
 
