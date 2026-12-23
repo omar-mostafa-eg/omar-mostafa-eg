@@ -9,7 +9,7 @@
 
 ## Now
 
-Three builds are open on my desk. The [vibe coding field guide](https://omar-mostafa-eg.github.io/vibe-coding-field-guide/), a page you can play. [Evacurate](https://github.com/omar-mostafa-eg/evacurate), an Arduino exit system that answers in 0.4 seconds. And [Nexus](https://github.com/Omar-Mohamad/Nexus-CRM-Project), a local-first encrypted CRM for Windows. The last two are with Omar Mohamed. I study physics, electronics and CS & AI at FCIT, Innovation University.
+Three builds are open on my desk. The [vibe coding field guide](https://omar-mostafa-eg.github.io/vibe-coding-field-guide/), a page you can play. [Evacurate](https://github.com/omar-mostafa-eg/evacurate), an Arduino exit system that answers in 0.4 seconds. And [Nexus](https://github.com/omar-mostafa-eg/nexus-crm), a local-first encrypted CRM that runs in the browser: my own implementation of the idea behind Omar Mohamed's Windows app. The last two are with Omar Mohamed. I study physics, electronics and CS & AI at FCIT, Innovation University.
 
 ## Selected work
 
